@@ -1,0 +1,19 @@
+{
+  "name": "calliq",
+  "version": "1.0.0",
+  "description": "AI-powered Call Intelligence Platform",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npx ng serve",
+    "build": "npm run build:server && npm run build:client",
+    "build:server": "cd server && npm run build",
+    "build:client": "cd client && npx ng build --configuration production",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "test:integration": "node scripts/test-example-upload.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
